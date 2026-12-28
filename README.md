@@ -1,16 +1,15 @@
-# 2-Layer Neural Network
+# Neural Networks
 
-A simple implementation of a 2-layer neural network built from scratch in Python.
+A collection of neural network implementations built from scratch and using popular frameworks.
 
-## Features
-- Forward propagation
-- Backward propagation (gradient descent)
-- Weight and bias updates
+## Projects Overview
 
-## Requirements
-- Python 3.x
-- NumPy
+- **2-Layer Neural Network**: Simple feedforward network from scratch in Python & NumPy with manual backpropagation.
+- **Multi-Layer Perceptron**: Deep feedforward neural network with configurable layers and activation functions.
 
-## How to Run
+## Getting Started
+
+Clone the repository:
 ```bash
-python two_layer_nn.py
+git clone [https://github.com/Gyro9390/neural-networks-.git](https://github.com/Gyro9390/neural-networks-.git)
+cd neural-networks-
