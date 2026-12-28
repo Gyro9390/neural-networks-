@@ -1,6 +1,6 @@
 # Neural Networks
 
-A collection of neural network implementations built from scratch and using popular frameworks.
+A simple implementation of neural networks from scratch
 
 ## Projects Overview
 
